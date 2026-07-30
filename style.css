@@ -1,0 +1,133 @@
+# 🚀 Antigravity - Neon Physics Arcade Game
+
+Trò chơi 2D Arcade & Mô phỏng Vật lý Đảo ngược Trọng lực với đồ họa **Cyberpunk Neon Space**, hiệu ứng hạt (particles) sống động và bộ tổng hợp âm thanh **Web Audio API** độc đáo.
+
+![Antigravity Preview](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
+
+## 🌟 Tính Năng Nổi Bật
+
+1. **Cơ chế Vật lý Antigravity**:
+   - Nhân vật lơ lửng với gia tốc & vận tốc mượt mà.
+   - Nhấn **Space / Chuột / Cảm ứng màn hình** để đảo ngược hướng trọng lực (lật từ dưới lên hoặc ngược lại).
+   - Hiệu ứng sóng xung kích (Shockwave Wave Ring) bùng nổ tức thì mỗi khi lật trọng lực.
+
+2. **Chướng Ngại Vật & Hố Đen Vũ Trụ**:
+   - **Thiên thạch (Asteroids)**: Các đa giác góc cạnh tự xoay tròn với nhiều kích thước.
+   - **Chùm Laser (Quantum Laser)**: Các cột năng lượng quét dọc/ngang màn hình.
+   - **Hố đen (Black Hole)**: Tạo lực hút vật lý kéo nhân vật lại gần nếu đi quá gần phạm vi hố đen.
+
+3. **Vật Phẩm Bổ Trợ (Power-ups)**:
+   - 🛡️ **Energy Shield**: Tạo khiên bảo vệ hấp thụ 1 lần va chạm.
+   - ⏱️ **Chronos Surge**: Làm chậm thời gian (Slow-motion) trong 5 giây.
+   - 💥 **Anti-Matter Pulse**: Phá hủy toàn bộ chướng ngại vật đang hiển thị.
+   - 💎 **Quantum Crystals**: Tăng trực tiếp 250 điểm thưởng.
+
+4. **Âm Thanh & Đồ Họa Đỉnh Cao**:
+   - **Giao diện Glassmorphism**: Khung bảng điểm HUD & Modal trong suốt với hiệu ứng mờ nhòe backdrop.
+   - **Web Audio API Procedural Synthesizer**: Tự tổng hợp hiệu ứng âm thanh (lật trọng lực, ăn điểm, nổ, làm chậm) bằng tần số sóng âm, không cần tải bất kỳ file audio MP3/WAV bên ngoài.
+   - **Lưu kỷ lục (High Score)**: Tự động lưu trữ điểm cao nhất trên `localStorage` của trình duyệt.
+
+---
+
+## 📁 Cấu Trúc Dự Án (Project Structure)
+
+```text
+antigravity-game/
+├── index.html        # Cấu trúc HTML5 chuẩn SEO, Canvas & Overlay UI
+├── style.css         # Design System Cyberpunk Neon, Glassmorphism, Animations
+├── js/
+│   ├── audio.js      # Hệ thống tổng hợp âm thanh Web Audio API
+│   ├── particles.js  # Engine quản lý hiệu ứng hạt (Starfield, Shockwaves, Explosions)
+│   └── game.js       # Engine vật lý chính, xử lý vòng lặp game, va chạm & điểm số
+└── README.md         # Hướng dẫn chi tiết dự án & Đăng tải lên GitHub
+```
+
+---
+
+## 🎮 Hướng Dẫn Điều Khiển (Controls)
+
+| Thao tác | Hành động |
+| :--- | :--- |
+| **Phím Space / Click Chuột / Chạm màn hình** | Đảo ngược trọng lực (Lật lên / xuống) |
+| **Phím P** | Tạm dừng / Tiếp tục trò chơi |
+| **Phím M** | Bật / Tắt âm thanh |
+
+---
+
+## 💻 Cách Khởi Chạy Trên Máy Tính Local
+
+Vì dự án được xây dựng bằng **Vanilla HTML5/CSS3/JavaScript thuần**, bạn **KHÔNG CẦN** cài đặt Node.js hay bất kỳ thư viện nào!
+
+### Cách 1: Chạy trực tiếp bằng Trình duyệt (Đơn giản nhất)
+1. Tải hoặc giải nén thư mục `antigravity-game`.
+2. Nhấp kép (Double click) vào tệp `index.html` để mở trò chơi trên bất kỳ trình duyệt nào (Chrome, Edge, Firefox, Safari).
+
+### Cách 2: Sử dụng Live Server trên Visual Studio Code
+1. Mở thư mục `antigravity-game` bằng **VS Code**.
+2. Phải chuột vào `index.html` và chọn **Open with Live Server**.
+
+### Cách 3: Sử dụng Python HTTP Server (Nếu đã cài Python)
+Mở Terminal / Command Prompt tại thư mục dự án và chạy:
+```bash
+python -m http.server 8000
+```
+Sau đó truy cập địa chỉ `http://localhost:8000` trên trình duyệt.
+
+---
+
+## 📤 Hướng Dẫn Đưa Dự Án Lên GitHub & GitHub Pages
+
+Để chia sẻ trò chơi này cho bạn bè hoặc đưa vào Portfolio cá nhân, bạn có thể thực hiện theo các bước sau:
+
+### Bước 1: Khởi tạo Repository trên GitHub
+1. Truy cập [GitHub](https://github.com/) và đăng nhập tài khoản của bạn.
+2. Nhấn nút **New Repository** (+).
+3. Đặt tên Repository là `antigravity-game`.
+4. Chọn chế độ **Public** và nhấn **Create repository**.
+
+### Bước 2: Đẩy Code từ máy tính lên GitHub
+Mở Terminal / Command Prompt tại thư mục `antigravity-game` và chạy lần lượt các lệnh:
+
+```bash
+# 1. Khởi tạo Git
+git init
+
+# 2. Thêm tất cả các file vào Staging
+git add .
+
+# 3. Commit code
+git commit -m "Initial commit: Complete Antigravity Game"
+
+# 4. Đổi tên nhánh mặc định thành main
+git branch -M main
+
+# 5. Liên kết tới GitHub Repository của bạn (Thay YOUR_USERNAME bằng tên GitHub của bạn)
+git remote add origin https://github.com/YOUR_USERNAME/antigravity-game.git
+
+# 6. Đẩy code lên GitHub
+git push -u origin main
+```
+
+### Bước 3: Bật trang Web miễn phí với GitHub Pages
+1. Tại giao diện Repository `antigravity-game` trên GitHub, chuyển sang tab **Settings**.
+2. Chọn mục **Pages** ở thanh menu bên trái.
+3. Ở phần **Build and deployment** -> **Branch**, chọn nhánh `main` và thư mục `/ (root)`.
+4. Nhấn **Save**.
+5. Sau 1-2 phút, GitHub sẽ cấp cho bạn một đường link trang web trực tiếp dạng:
+   `https://YOUR_USERNAME.github.io/antigravity-game/`
+
+---
+
+## 📝 Chú Thích Mã Nguồn (Code Architecture Highlights)
+
+- **`js/audio.js`**: Sử dụng `AudioContext`, `OscillatorNode` và `GainNode` với đường cong tần số `exponentialRampToValueAtTime` để giả lập tiếng nổ và hiệu ứng lật trọng lực không tốn tài nguyên tải file.
+- **`js/particles.js`**: Sử dụng chế độ hòa trộn màu `ctx.globalCompositeOperation = 'lighter'` (Additive Blending) để tạo hiệu ứng phát sáng neon (Neon Glow) cuốn hút.
+- **`js/game.js`**: Xử lý va chạm chuẩn xác bằng thuật toán **Circle vs Circle** cho Thiên thạch/Hố đen và **Circle vs AABB (Axis-Aligned Bounding Box)** cho chùm Laser.
+
+---
+*Phát triển bởi Senior Developer với tình yêu dành cho Vật lý và Cyberpunk Aesthetic!* 🚀
